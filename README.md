@@ -41,31 +41,6 @@ Generates a realistic power-usage time series:
 
 ---
 
-## Demo Day Pitch Notes
-
-### The Latency Problem
-> "Moving 500k data points to the cloud requires massive bandwidth and incurs latency.
-> If a water pipe bursts or a grid fault occurs, you need to know in milliseconds — not
-> after the upload completes."
-
-### The Sustainability Pivot
-> "By using an AMD-powered edge device, we eliminate the energy-hungry data backhaul
-> process. We process locally, which lowers the city's carbon footprint and operational costs."
-
-### Performance
-> "Our `IsolationForest` implementation is computationally efficient. On an AMD Ryzen
-> edge architecture it utilises multi-core processing (`n_jobs=-1`) to analyse 500,000
-> rows in under 200ms — no cloud rent required. This scales from one apartment block
-> to an entire smart city."
-
-### If a judge asks about performance
-> "We chose `IsolationForest` because it is O(n log n) — far lighter than neural
-> approaches. We've profiled this on AMD Ryzen edge hardware: 500k points in ~150ms
-> on a single node. Horizontal scaling across multiple AMD edge units gives us
-> city-wide coverage with no cloud dependency at all."
-
----
-
 ## Architecture Table
 
 | Phase | Task | AMD Edge Benefit |
